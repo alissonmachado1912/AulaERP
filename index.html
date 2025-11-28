@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ERP Sim. - Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+  <div class="sidebar">
+    <div>
+      <div class="logo">
+        <img src="img/shield (3).png" class="icon">
+        <span>ERP Sim.</span>
+      </div>
+
+      <ul class="menu">
+        <li class="active" onclick="location.href='index.html'">
+          <img src="img/layout-dashboard.png" class="icon">
+          Dashboard
+        </li>
+
+        <li onclick="location.href='pages/financeiro.html'">
+          <img src="img/dollar-sign.png" class="icon">
+          Financeiro
+        </li>
+
+        <li onclick="location.href='pages/estoque.html'">
+          <img src="img/package.png" class="icon">
+          Estoque
+        </li>
+      </ul>
+    </div>
+
+    <div class="bottom">
+      <a class="logout">Sair</a>
+
+      <div class="user-area">
+        <img src="img/user.png" class="icon">
+        Usuário Logado: <span>Usuário Mock</span>
+      </div>
+    </div>
+  </div>
+
+
+  <main class="main-content">
+    <h2>Dashboard: <span>Visão Geral</span></h2>
+
+    <section class="cards">
+      <div class="card saldo">
+        <div class="card-header">
+          <h3>Saldo Líquido</h3>
+          <img src="img/dollar-sign1.png" alt="Símbolo de Dólar" class="card-icon">
+        </div>
+        <p class="valor verde">R$ 4.499,97</p>
+        <small>Receitas - Despesas</small>
+      </div>
+
+      <div class="card receita">
+        <h3>Receitas Totais</h3>
+        <p class="valor">R$ 9.199,97</p>
+        <small>Entradas financeiras</small>
+      </div>
+
+      <div class="card despesa">
+        <h3>Despesas Totais</h3>
+        <p class="valor vermelho">R$ 4.700,00</p>
+        <small>Saídas financeiras</small>
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="card estoque">
+        <h3>Estatísticas de Estoque</h3>
+        <p><a href="#">2</a> Produtos Cadastrados</p>
+        <p><a href="#">57</a> Unidades em Estoque</p>
+      </div>
+
+      <div class="card transacoes">
+        <h3>Últimas 5 Transações</h3>
+        <ul>
+          <li>Venda de Monitores (3 und) <span class="positivo">R$ 5.699,97</span></li>
+          <li>Pagamento Aluguel Escritório <span class="negativo">R$ 3.500,00</span></li>
+          <li>Serviços de Marketing Digital <span class="negativo">R$ 1.200,00</span></li>
+          <li>Venda Teclados (10 und) <span class="positivo">R$ 3.500,00</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ERP Sim. - Financeiro</title>
+  <link rel="stylesheet" href="../css/financeiro.css">
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="logo-container">
+      <img src="../img/shield (3).png" class="icon-logo" alt="">
+      <h1 class="logo">ERP Sim.</h1>
+    </div>
+
+    <nav class="menu">
+      <a href="../index.html">
+        <img src="../img/layout-dashboard.png" class="menu-icon">
+        Dashboard
+      </a>
+
+      <a class="active" href="financeiro.html">
+        <img src="../img/dollar-sign1.png" class="menu-icon">
+        Financeiro
+      </a>
+
+      <a href="#">
+        <img src="../img/package.png" class="menu-icon">
+        Estoque
+      </a>
+    </nav>
+
+    <div class="bottom">
+      <a href="#" class="logout">Sair</a>
+      <p class="user">
+        <img src="../img/user.png" class="user-icon">
+        Usuário Logado: <span>Usuário Mock</span>
+      </p>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <h2>Módulo Financeiro</h2>
+
+    <section class="card nova-transacao">
+      <h3>Nova Transação</h3>
+
+      <div class="form-grid">
+        <div class="campo">
+          <label>Descrição</label>
+          <input type="text" placeholder="Descrição da transação">
+        </div>
+
+        <div class="campo">
+          <label>Valor (R$)</label>
+          <input type="number" placeholder="0.00">
+        </div>
+
+        <div class="campo">
+          <label>Tipo</label>
+          <select>
+            <option>Receita</option>
+            <option>Despesa</option>
+          </select>
+        </div>
+
+        <button class="btn-add">+ Adicionar</button>
+      </div>
+    </section>
+
+    <section class="card historico">
+      <h3>Histórico de Transações (Saldo: R$ 4.499,97)</h3>
+
+      <table>
+        <thead>
+          <tr>
+            <th>DATA</th>
+            <th>DESCRIÇÃO</th>
+            <th>TIPO</th>
+            <th>VALOR</th>
+            <th>AÇÕES</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>05/10/2025</td>
+            <td>Venda de Monitores (3 und)</td>
+            <td><span class="tag receita">Receita</span></td>
+            <td class="valor verde">R$ 5.699,97</td>
+            <td><img src="../img/lixeira.png" class="trash"></td>
+          </tr>
+
+          <tr>
+            <td>05/10/2025</td>
+            <td>Pagamento Aluguel Escritório</td>
+            <td><span class="tag despesa">Despesa</span></td>
+            <td class="valor vermelho">R$ 3.500,00</td>
+            <td><img src="../img/lixeira.png" class="trash"></td>
+          </tr>
+
+          <tr>
+            <td>05/10/2025</td>
+            <td>Serviços de Marketing Digital</td>
+            <td><span class="tag despesa">Despesa</span></td>
+            <td class="valor vermelho">R$ 1.200,00</td>
+            <td><img src="../img/lixeira.png" class="trash"></td>
+          </tr>
+
+          <tr>
+            <td>05/10/2025</td>
+            <td>Venda Teclados (10 und)</td>
+            <td><span class="tag receita">Receita</span></td>
+            <td class="valor verde">R$ 3.500,00</td>
+            <td><img src="../img/lixeira.png" class="trash"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</body>
+
+</html>
